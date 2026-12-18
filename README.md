@@ -1,37 +1,47 @@
-<p align="center">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_logo.svg/330px-Mitsubishi_logo.svg.png" width="55" alt="mitsubishi logo">
-</p>
-
-<h1 align="center">mitsubishi plc programming</h1>
-
-<p align="center">
-  <sub>industrial automation & control systems</sub>
-</p>
-
-<p align="center">
-  <img src="https://www.mitsubishielectric.com/fa/specimg/prodimg/CMPPLC/DA0000294025/fx5u-32mt_es.jpg" height="100" alt="fx5u">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://www.mitsubishielectric.com/fa/specimg/prodimg/MODPLC/MDA500100761/R00CPU.jpg" height="100" alt="r00cpu">
-</p>
-
-<p align="center">
-  <sub>melsec iq-f · melsec iq-r · got2000</sub>
-</p>
-
----
+<h1 align="left">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_logo.svg/330px-Mitsubishi_logo.svg.png" width="38" align="center" alt="mitsubishi logo">
+  &nbsp;mitsubishi plc programming
+</h1>
 
 a collection of ladder logic programs, hmi designs and automation exercises developed during mitsubishi plc training.
 
 ### setup
 
-| component | specification |
-| :--- | :--- |
-| plc series | melsec iq-f & iq-r |
-| cpu | fx5u & r00cpu |
-| hardware practice | r00cpu |
-| hmi | got2000 |
-| software | gx works3 & gt designer3 |
-| language | ladder diagram (ld) |
+<table>
+  <tr>
+    <th align="left">component</th>
+    <th align="left">specification</th>
+    <td rowspan="7" align="left" valign="middle">
+      <img src="https://www.mitsubishielectric.com/fa/specimg/prodimg/CMPPLC/DA0000294025/fx5u-32mt_es.jpg" height="105" alt="fx5u">
+      <br>
+      <img src="https://www.mitsubishielectric.com/fa/specimg/prodimg/MODPLC/MDA500100761/R00CPU.jpg" height="105" alt="r00cpu">
+    </td>
+  </tr>
+  <tr>
+    <td>plc series</td>
+    <td>melsec iq-f & iq-r</td>
+  </tr>
+  <tr>
+    <td>cpu</td>
+    <td>fx5u & r00cpu</td>
+  </tr>
+  <tr>
+    <td>hardware practice</td>
+    <td>r00cpu</td>
+  </tr>
+  <tr>
+    <td>hmi</td>
+    <td>got2000</td>
+  </tr>
+  <tr>
+    <td>software</td>
+    <td>gx works3 & gt designer3</td>
+  </tr>
+  <tr>
+    <td>language</td>
+    <td>ladder diagram (ld)</td>
+  </tr>
+</table>
 
 ### programs & exercises
 
@@ -55,6 +65,4 @@ a collection of ladder logic programs, hmi designs and automation exercises deve
 
 ---
 
-<p align="center">
-  <sub>mitsubishi electric · plc & dcs training · december 2026</sub>
-</p>
+<sub>mitsubishi electric · plc & dcs training · december 2026</sub>
