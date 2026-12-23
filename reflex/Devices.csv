@@ -1,0 +1,47 @@
+Address,Type,Description,GOT use
+X1,Input,React on rising edge and reject high level on arming or during wait,Physical only
+X2,Input,Start continue retry report or restart on rising edge,Physical only
+X3,Input,Clear session and records on rising edge,Physical only
+SM400,System bit,Continuous scan enable,
+SM402,System bit,First RUN scan,
+M1,Bit,React pulse,
+M2,Bit,Continue pulse,
+M3,Bit,Reset pulse,
+M4,Bit,Reset or recover invalid state,
+M5,Bit,New five-trial session,
+M6,Bit,Arm or retry one trial,
+M7,Bit,False start pulse,
+M8,Bit,Commit one successful trial,
+M10,Bit,GO state request for an optional verified lamp,No Y address assigned
+T0,OUTHS,Variable waiting timer in ms with preset D102,
+T1,OUTHS,GO timer in ms with preset 5000. Current value copied on success,
+D0,Word,Published base screen number 1 through 7,Base screen switching
+D100,Word,Working state. 1 home 2 wait 3 GO 4 result 5 early 6 timeout 7 report,
+D101,Word,State at start of decision logic,
+D102,Word,Wait preset 2000 through 6000 ms,
+D103,Word,Free-running delay phase modulo 4001,
+D104,Word,Last captured response in ms,B4
+D105,Word,Best response since reset in ms,B4
+D106,Word,Personal best valid flag including zero,
+D107,Word,False starts since reset saturating at 32767,
+D110,Word,Successful trials 0 through 5,
+D111,Word,Current trial 1 through 5,B2 and B4
+D112,Word,Session minimum in ms,B7
+D113,Word,Session maximum in ms,B7
+D114,Word,Arcade rating code 1 through 6,
+D115,Word,Last accepted sample for comparison before overwrite,
+D116,Word,1 when strictly faster than prior valid trial in this session,
+D120-D121,DWord,Sum of valid times in ms,
+D122-D123,DWord,Zero extended sample,
+D124-D125,DWord,Nearest whole ms average after trial 5,B7 reads low word D124
+D126-D127,DWord,Division remainder,
+D128-D129,DWord,Sum plus 2 for rounding,
+D130,Word,Trial 1 in ms,B7
+D131,Word,Trial 2 in ms,B7
+D132,Word,Trial 3 in ms,B7
+D133,Word,Trial 4 in ms,B7
+D134,Word,Trial 5 in ms,B7
+D200-D207,ASCII,Rating 16 characters low byte first,B4
+D210-D225,ASCII,Slogan 32 characters low byte first,B4
+D230-D245,ASCII,Improvement or spaces 32 characters low byte first,B4
+D110-D139,Reserved,Entire block cleared at session start including spare words,

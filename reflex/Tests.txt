@@ -1,0 +1,9 @@
+Offline scan model only. Synthetic timer ticks, no physical I/O or GOT link.
+PASS  Home > Wait > GO > Result, captured 237 ms survives timer reset
+PASS  Held X1, held X2 and false start at wait expiry
+PASS  Timeout priority at 5000 ms and X3 reset
+PASS  All seven screen IDs, five stored scores, total 1185, mean 237, best 211, worst 264
+PASS  Five distinct delays within 2 to 6 s in test run
+PASS  Restart preserves PB, comparison uses prior valid score
+PASS  Six rating boundaries, zero result, 4999 ms and ASCII rating
+PASS  High total, rounding and simultaneous X3 priority
